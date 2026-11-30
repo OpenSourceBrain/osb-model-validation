@@ -26,6 +26,7 @@ jobs:
           - PyNEST:3.1
           - "NEURON"
           - "PyNEURON:8.2.6"
+          - "NEURON:9.0.1"
           - PyNN
           - PyNN_Brian2
           - PyNN_NEURON

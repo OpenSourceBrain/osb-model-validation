@@ -11,7 +11,7 @@ DEFAULT_NEURON_VERSION = "8.2.7"
 
 
 def _supports_pip_install(version):
-    return bool(re.match(r"^7\.8($|\.)|^8\.", version))
+    return bool(re.match(r"^7\.8($|\.)|^(8|9)\.", version))
 
 
 def install_neuron(version):

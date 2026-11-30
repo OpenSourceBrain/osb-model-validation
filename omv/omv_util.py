@@ -56,6 +56,9 @@ def main():
             inform("Failed due to non passing tests")
             if not exit_zero:
                 exit(1)
+            else:
+                inform("Exiting with code 0 (i.e. not indicating a failure) due to --exit-zero option")
+                exit(0)
 
     elif arguments["all"]:
         try:
@@ -80,6 +83,9 @@ def main():
             inform("Failed due to non passing tests")
             if not exit_zero:
                 exit(1)
+            else:
+                inform("Exiting with code 0 (i.e. not indicating a failure) due to --exit-zero option")
+                exit(0)
 
     # Includes *.omt_, i.e. temporary test files
     elif arguments["all_"]:
