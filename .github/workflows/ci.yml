@@ -26,6 +26,7 @@ jobs:
           - PyNEST:3.1
           - "NEURON"
           - "PyNEURON:8.2.6"
+          - "NEURON:9.0.1"
           - PyNN
           - PyNN_Brian2
           - PyNN_NEURON
@@ -54,9 +55,9 @@ jobs:
           # - jNeuroML_Moose # not yet working on py3.12
 
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     - name: Set up Python  ${{ matrix.python-version }}
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version:  ${{ matrix.python-version }}
 
