@@ -5,7 +5,6 @@ from omv.engines.utils.wdir import working_dir
 from sysconfig import get_paths
 
 
-
 def install_xpp(version="latest"):
     if version is None:
         version = "latest"

@@ -34,7 +34,13 @@ def test_install_neuron_supported_versions_use_pip(monkeypatch, version):
 
 @pytest.mark.parametrize(
     "version,expected",
-    [("7.8", True), ("7.8.1", True), ("8.2.7", True), ("7.80", False), ("7.7.2", False)],
+    [
+        ("7.8", True),
+        ("7.8.1", True),
+        ("8.2.7", True),
+        ("7.80", False),
+        ("7.7.2", False),
+    ],
 )
 def test_supports_pip_install_matches_supported_families(version, expected):
     assert getnrn._supports_pip_install(version) is expected

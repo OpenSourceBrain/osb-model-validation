@@ -13,22 +13,19 @@ def install_nest(version):
 
     inform("Installing NEST version %s" % version, indent=2, verbosity=1)
 
-    ver = [int(x) for x in version.split(".")]  
+    ver = [int(x) for x in version.split(".")]
     if ver[0] == 3 and (ver[1] >= 10):
         inform(
-            "Installing NEST %s using pip"
-            % version,
+            "Installing NEST %s using pip" % version,
             indent=2,
             verbosity=1,
         )
         pip_install("nest-simulator", version)
         import nest
 
-        m = "Successfully installed NEST %s..."%nest.__version__
+        m = "Successfully installed NEST %s..." % nest.__version__
 
     else:
-
-
         nestpath = os.path.join(os.environ["HOME"], "nest")
         nestpath2 = os.path.join(os.environ["HOME"], "nest/nest")
         nestinstallpath = os.path.join(os.environ["HOME"], "nest/nest")
@@ -54,7 +51,8 @@ def install_nest(version):
                 [
                     "wget",
                     "-nv",
-                    "https://github.com/nest/nest-simulator/archive/v%s.tar.gz" % (version),
+                    "https://github.com/nest/nest-simulator/archive/v%s.tar.gz"
+                    % (version),
                 ]
             )
             check_output(["tar", "xzvf", "v%s.tar.gz" % version])
