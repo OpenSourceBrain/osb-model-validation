@@ -11,11 +11,11 @@ on:
 jobs:
   build:
 
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
-        python-version: [ "3.12" ] 
+        python-version: [ "3.13" ] 
         engine:
           - Arbor
           - "Brian2:2.9.0"
