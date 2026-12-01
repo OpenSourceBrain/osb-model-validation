@@ -7,7 +7,7 @@ from omv.common.inout import pip_install
 
 from omv.engines.utils.wdir import working_dir
 
-DEFAULT_NEURON_VERSION = "8.2.7"
+DEFAULT_NEURON_VERSION = "9.0.2"
 
 
 def _supports_pip_install(version):

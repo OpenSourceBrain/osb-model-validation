@@ -9,7 +9,7 @@ from omv.common.inout import pip_install
 
 def install_nest(version):
     if not version:
-        version = "3.7"
+        version = "3.10"
 
     inform("Installing NEST version %s" % version, indent=2, verbosity=1)
 
