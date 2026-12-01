@@ -23,7 +23,7 @@ jobs:
           - EDEN
           - "NEST:3.3"
           - PyNEST    
-          - PyNEST:3.1
+          - "PyNEST:3.10"
           - "NEURON"
           - "PyNEURON:8.2.6"
           - "NEURON:9.0.1"
