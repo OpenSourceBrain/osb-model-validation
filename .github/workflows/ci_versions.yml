@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.11", "3.12", "3.13"]
+        python-version: ["3.12", "3.13", "3.14"]
         runs-on: [ubuntu-latest, ubuntu-24.04, macos-latest ]
 
     steps:
@@ -50,7 +50,7 @@ jobs:
       run: |
         omv all -V --engine=jNeuroML_NEURON
         omv test -V utilities/tests/.test.exIzh.jnmlnetpyne.omt
-        
+
         omv test -V utilities/tests/.test.pynn.nrn.omt
         omv test -V utilities/tests/.test.pynn.nest.omt
         omv test -V utilities/tests/.test.pynn.brian2.omt
