@@ -11,11 +11,11 @@ on:
 jobs:
   build:
 
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-22.04
     strategy:
       fail-fast: false
       matrix:
-        python-version: [ "3.13" ] 
+        python-version: [ "3.12" ] 
         engine:
           - Arbor
           - "Brian2:2.9.0"
@@ -25,7 +25,7 @@ jobs:
           - PyNEST    
           - "PyNEST:3.10"
           - "NEURON"
-          - "PyNEURON:8.2.6"
+          - "PyNEURON:8.2.7"
           - "NEURON:9.0.1"
           - PyNN
           - PyNN_Brian2
