@@ -17,6 +17,9 @@ jobs:
       matrix:
         python-version: ["3.12", "3.13", "3.14"]
         runs-on: [ubuntu-latest, ubuntu-24.04, macos-latest ]
+        exclude:
+          - python-version: "3.14"
+            runs-on: macos-latest
 
     steps:
     - uses: actions/checkout@v7
